@@ -1,7 +1,11 @@
 
-/* =================================
-   1. GENERAL SETTINGS
-================================= */
+/* ==========================================
+   LAAG: MORE THAN JUST HANGING OUT
+========================================== */
+
+/* 1. GENERAL SETTINGS */
+
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Fredoka:wght@400;500;600;700&display=swap');
 
 * {
     box-sizing: border-box;
@@ -13,103 +17,102 @@ html {
 
 body {
     margin: 0;
-    padding: 0;
-    background-color: #fff7fa;
-    color: #39313a;
-    font-family: Georgia, "Times New Roman", serif;
-    line-height: 1.7;
+    padding: 20px;
+    background-color: #fff5fa;
+    color: #985b91;
+    font-family: 'Comic Neue', cursive;
+    line-height: 1.6;
 }
 
-/* =================================
-   2. MAIN CONTENT
-================================= */
+/* 2. MAIN PAGE */
 
 blockquote {
-    max-width: 1150px;
-    margin: 35px auto;
+    max-width: 1050px;
+    margin: 20px auto;
     padding: 35px;
     background-color: #ffffff;
-    border-radius: 15px;
+    border: 2px solid #e8b9e3;
+    position: relative;
 }
 
-/* =================================
-   3. NAVIGATION BAR
-================================= */
+/* 3. NAVIGATION */
 
 nav {
     display: flex;
-    justify-content: center;
     align-items: center;
-    gap: 35px;
-    padding: 20px;
-    background-color: #f5dce9;
-    border-radius: 10px;
+    gap: 15px;
+    padding: 12px;
+    flex-wrap: wrap;
 }
 
 nav a {
-    color: #754765;
     text-decoration: none;
-    font-size: 16px;
-    font-weight: bold;
+    color: #8e398a;
+    background-color: #f8c4e5;
+    padding: 6px 20px;
+    border-radius: 25px;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
 }
 
 nav a:hover {
-    color: #c06b98;
-    text-decoration: underline;
+    background-color: #d9c2fa;
+    color: #773a91;
 }
 
-/* =================================
-   4. HEADINGS
-================================= */
+/* 4. MAIN TITLE */
 
 h1 {
-    color: #754765;
-    font-size: 42px;
-    text-align: center;
+    font-family: 'Fredoka', cursive;
+    font-size: 48px;
+    font-weight: 700;
+    color: #a64b9c;
+    text-align: left;
+    margin: 30px 0;
     line-height: 1.2;
-    margin: 35px 0;
 }
 
+/* 5. SECTION HEADINGS */
+
 h2 {
-    color: #9b5d7c;
-    font-size: 27px;
-    margin-top: 40px;
-    margin-bottom: 15px;
+    display: inline-block;
+    background-color: #f5b6df;
+    color: #983d91;
+    font-family: 'Fredoka', cursive;
+    font-size: 25px;
+    font-weight: 700;
+    padding: 5px 22px;
+    border-radius: 35px;
+    margin: 25px 0 15px;
     text-align: left;
 }
 
-font {
-    font-size: inherit !important;
-}
-
-/* =================================
-   5. PARAGRAPHS
-================================= */
+/* 6. PARAGRAPHS */
 
 p {
+    font-family: 'Comic Neue', cursive;
     font-size: 17px;
-    line-height: 1.8;
+    line-height: 1.7;
+    color: #925b91;
     text-align: justify;
-    margin: 15px 0;
+    margin: 12px 0;
 }
 
-/* =================================
-   6. IMAGE AND TEXT LAYOUT
-   CSS GRID
-================================= */
+/* 7. IMAGE AND TEXT ARRANGEMENT */
 
 table {
     display: block;
     width: 100%;
+    margin: 20px 0;
     border-collapse: collapse;
-    margin: 25px 0;
 }
 
 tr {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
-    align-items: center;
-    gap: 25px;
+    grid-template-columns: 40% 60%;
+    align-items: start;
+    gap: 15px;
     width: 100%;
 }
 
@@ -125,66 +128,79 @@ td img {
     max-width: 100%;
     height: auto;
     object-fit: cover;
-    border-radius: 10px;
+    border-radius: 4px;
 }
 
-/* =================================
-   7. HORIZONTAL LINES
-================================= */
+/* 8. DECORATIVE IMAGE BANNERS */
+
+img {
+    max-width: 100%;
+}
+
+/* 9. DECORATIVE DIVIDERS */
 
 hr {
     border: none;
-    height: 2px;
-    background-color: #e9c5d7;
-    margin: 30px 0;
+    height: 12px;
+    margin: 25px 0;
+    background:
+        radial-gradient(
+            ellipse at center,
+            #a64b9c 0%,
+            #a64b9c 45%,
+            transparent 48%
+        );
+    background-size: 55px 12px;
+    background-repeat: repeat-x;
+    opacity: 0.9;
 }
 
-/* =================================
-   8. FOOTER
-================================= */
+/* 10. FOOTER */
 
 footer {
-    margin-top: 45px;
-    padding: 25px;
+    margin-top: 35px;
+    padding: 15px;
+    background-color: #f8c1e1;
     text-align: center;
-    background-color: #f5dce9;
-    color: #754765;
-    border-radius: 10px;
 }
 
 footer p {
+    color: #8e398a;
+    font-family: 'Fredoka', cursive;
+    font-weight: 700;
     text-align: center;
-    font-size: 15px;
+    font-size: 17px;
 }
 
-/* =================================
-   9. TABLET RESPONSIVENESS
-================================= */
+/* 11. TABLET RESPONSIVENESS */
 
 @media screen and (max-width: 768px) {
 
+    body {
+        padding: 10px;
+    }
+
     blockquote {
-        margin: 15px;
         padding: 20px;
+        margin: 10px auto;
     }
 
     h1 {
-        font-size: 34px;
+        font-size: 38px;
     }
 
     h2 {
-        font-size: 24px;
+        font-size: 22px;
     }
 
     tr {
-        gap: 15px;
+        grid-template-columns: 40% 60%;
+        gap: 10px;
     }
 
 }
 
-/* =================================
-   10. MOBILE RESPONSIVENESS
-================================= */
+/* 12. MOBILE RESPONSIVENESS */
 
 @media screen and (max-width: 480px) {
 
@@ -193,32 +209,34 @@ footer p {
     }
 
     blockquote {
+        padding: 15px;
         margin: 0;
-        padding: 18px;
-        border-radius: 0;
+        border: none;
     }
 
     nav {
-        gap: 20px;
-        padding: 15px 5px;
-        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
     }
 
     nav a {
-        font-size: 14px;
+        font-size: 13px;
+        padding: 6px 15px;
     }
 
     h1 {
-        font-size: 30px;
+        font-size: 32px;
         text-align: center;
     }
 
     h2 {
-        font-size: 22px;
+        font-size: 20px;
+        max-width: 100%;
     }
 
     p {
-        font-size: 16px;
+        font-size: 15px;
+        line-height: 1.6;
         text-align: left;
     }
 
@@ -232,16 +250,17 @@ footer p {
     }
 
     td img {
-        max-width: 100%;
+        width: 100%;
         height: auto;
     }
 
     hr {
-        margin: 22px 0;
+        margin: 20px 0;
     }
 
     footer {
-        padding: 18px;
+        padding: 12px;
     }
 
 }
+
