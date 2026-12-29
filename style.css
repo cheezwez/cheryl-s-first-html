@@ -1,0 +1,247 @@
+
+/* =================================
+   1. GENERAL SETTINGS
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #fff7fa;
+    color: #39313a;
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.7;
+}
+
+/* =================================
+   2. MAIN CONTENT
+================================= */
+
+blockquote {
+    max-width: 1150px;
+    margin: 35px auto;
+    padding: 35px;
+    background-color: #ffffff;
+    border-radius: 15px;
+}
+
+/* =================================
+   3. NAVIGATION BAR
+================================= */
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    padding: 20px;
+    background-color: #f5dce9;
+    border-radius: 10px;
+}
+
+nav a {
+    color: #754765;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c06b98;
+    text-decoration: underline;
+}
+
+/* =================================
+   4. HEADINGS
+================================= */
+
+h1 {
+    color: #754765;
+    font-size: 42px;
+    text-align: center;
+    line-height: 1.2;
+    margin: 35px 0;
+}
+
+h2 {
+    color: #9b5d7c;
+    font-size: 27px;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+font {
+    font-size: inherit !important;
+}
+
+/* =================================
+   5. PARAGRAPHS
+================================= */
+
+p {
+    font-size: 17px;
+    line-height: 1.8;
+    text-align: justify;
+    margin: 15px 0;
+}
+
+/* =================================
+   6. IMAGE AND TEXT LAYOUT
+   CSS GRID
+================================= */
+
+table {
+    display: block;
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+}
+
+tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+}
+
+td {
+    display: block;
+    min-width: 0;
+    padding: 5px;
+}
+
+td img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* =================================
+   7. HORIZONTAL LINES
+================================= */
+
+hr {
+    border: none;
+    height: 2px;
+    background-color: #e9c5d7;
+    margin: 30px 0;
+}
+
+/* =================================
+   8. FOOTER
+================================= */
+
+footer {
+    margin-top: 45px;
+    padding: 25px;
+    text-align: center;
+    background-color: #f5dce9;
+    color: #754765;
+    border-radius: 10px;
+}
+
+footer p {
+    text-align: center;
+    font-size: 15px;
+}
+
+/* =================================
+   9. TABLET RESPONSIVENESS
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    blockquote {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    tr {
+        gap: 15px;
+    }
+
+}
+
+/* =================================
+   10. MOBILE RESPONSIVENESS
+================================= */
+
+@media screen and (max-width: 480px) {
+
+    body {
+        padding: 0;
+    }
+
+    blockquote {
+        margin: 0;
+        padding: 18px;
+        border-radius: 0;
+    }
+
+    nav {
+        gap: 20px;
+        padding: 15px 5px;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 16px;
+        text-align: left;
+    }
+
+    tr {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    td {
+        width: 100%;
+    }
+
+    td img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    hr {
+        margin: 22px 0;
+    }
+
+    footer {
+        padding: 18px;
+    }
+
+}
